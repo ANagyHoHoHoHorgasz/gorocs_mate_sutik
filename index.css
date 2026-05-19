@@ -75,3 +75,28 @@ p {
     max-width:  60ch;
     font-weight: 400;
 }
+table {
+    margin: auto;
+    max-width: 1080px;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 5px;
+}
+
+tr:nth-child(odd) {
+  background-color: #8d5b1a;
+}
+
+tr:nth-child(even) {
+  background-color: #feda70;
+}
+footer p {
+    margin: auto;
+    text-align: center;
+    background-color: #8d5b1a;
+    width: 1080px;
+    border-radius: 10px;
+}

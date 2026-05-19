@@ -102,7 +102,7 @@ Alakítsd ki a táblázatot és a footert a mintának megfelelően!!!
 színek:
 #8d5b1a;
 #feda70;
-maximum szélesség 1080px
+maximum szélesség 1080px  
 
 
 5. feladat
